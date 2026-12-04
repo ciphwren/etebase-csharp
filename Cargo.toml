@@ -1,8 +1,8 @@
 [package]
 name = "etebase-csharp"
 description = "C# bindings to etebase-rs"
-homepage = "https://github.com/nikossvnk/etebase-csharp/"
-repository = "https://github.com/nikossvnk/etebase-csharp/"
+homepage = "https://github.com/ciphwren/etebase-csharp/"
+repository = "https://github.com/ciphwren/etebase-csharp/"
 version = "0.1.0"
 authors = ["Tom Hacohen <tom@stosb.com>"]
 edition = "2018"
@@ -19,7 +19,7 @@ env_logger = "^0.11"
 log = "^0.4.6"
 
 [dependencies]
-etebase = { git = "https://github.com/nikossvnk/etebase-rs", rev = "3ae5348bdf29aaa2f4733f3b88d2bb5b27d330e3" }
+etebase = { package = "ciphwren-etebase", git = "https://github.com/ciphwren/etebase-rs", rev = "d9e9072a2104b66cbf198579fa00002d9ccc285d" }
 
 # Builds OpenSSL into the library, so it doesn't need the system's. etebase only uses OpenSSL
 # outside Windows and Apple targets: there it uses the system's TLS.

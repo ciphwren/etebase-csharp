@@ -12,7 +12,7 @@ A C# library for Etebase
 
 # Documentation
 
-The C# bindings are not yet documented, but the API is almost identical to the Python one, with the main difference being the CamelCase vs the snake case. See [etebase-py](https://github.com/nikossvnk/etebase-py) and its type stubs.
+The C# bindings are not yet documented, but the API is almost identical to the Python one, with the main difference being the CamelCase vs the snake case. See [etebase-py](https://github.com/ciphwren/etebase-py) and its type stubs.
 
 # Using
 
